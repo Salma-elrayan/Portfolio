@@ -1,0 +1,274 @@
+/* .hero-container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background:
+    radial-gradient(circle at top right, rgba(160, 82, 45, 0.5), transparent 50%),
+    radial-gradient(circle at bottom left, rgba(160, 82, 45, 0.5), transparent 50%),
+    #1e1b1b;
+  overflow: hidden;
+}
+
+.hero-text {
+  text-align: center;
+  font-family: 'Arial Black', sans-serif;
+  color: white;
+  line-height: 0.85;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-weight: 800;
+}
+
+.hero-text p {
+  font-size: 330px;
+  margin: 0;
+  letter-spacing: 0;
+}
+
+.port-line {
+  transform: translateX(100px);
+}
+
+.folio-line {
+  transform: translateX(-100px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.letter-o {
+  margin-left: -30px;
+}
+
+.folio-line span {
+  letter-spacing: 0;
+}
+
+
+.port-line img {
+  position: relative;
+  top: -80px;
+  margin-right: 10px;
+  width: 100px;
+  height: auto;
+}
+
+.degree-stars {
+  position: relative;
+  top: -30px;
+  left: 400px;
+  width: 100px;
+  height: auto;
+}
+
+@media (max-width: 768px) {
+  .hero-text p {
+    font-size: 120px;
+  }
+
+  .port-line {
+    transform: translateX(40px);
+  }
+
+  .folio-line {
+    transform: translateX(-40px);
+  }
+
+  
+  .port-line img {
+    top: -40px;
+    width: 50px;
+  }
+
+
+  .degree-star {
+    top: -15px;
+    left: 40px;
+    width: 50px;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .hero-text p {
+    font-size: 200px;
+  }
+
+  .port-line {
+    transform: translateX(70px);
+  }
+
+  .folio-line {
+    transform: translateX(-70px);
+  }
+
+  .port-line img {
+    top: -60px;
+    width: 70px;
+  }
+
+
+  .degree-stars {
+    top: -20px;
+    left: 70px;
+    width: 70px;
+  }
+}  */
+/* نفس الكود اللي فوق بالظبط مع تعديل بسيط */
+.hero-container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background:
+    radial-gradient(circle at top right, rgba(160, 82, 45, 0.5), transparent 50%),
+    radial-gradient(circle at bottom left, rgba(160, 82, 45, 0.5), transparent 50%),
+    #1e1b1b;
+  overflow: hidden;
+}
+
+.hero-text {
+  text-align: center;
+  font-family: 'Arial Black', sans-serif;
+  color: white;
+  line-height: 0.85;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-weight: 800;
+}
+
+/* افتراضي مخفي */
+.hero-text p {
+  font-size: 330px;
+  margin: 0;
+  opacity: 0;
+}
+
+/* الأنيميشن */
+.animate-show .port-line {
+  animation: slideInRight 1.5s ease-in-out forwards;
+  animation-delay: 0.2s;
+}
+
+.animate-show .folio-line {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: slideInLeft 1.5s ease-in-out forwards;
+  animation-delay: 0.8s;
+}
+
+.animate-show .port-line img {
+  opacity: 0;
+  transform: scale(0.5) rotate(-90deg);
+  animation: starPop 1.2s ease-out forwards;
+  animation-delay: 1.6s;
+}
+
+.animate-show .degree-stars {
+  opacity: 0;
+  transform: scale(0.5) rotate(-90deg);
+  animation: starPop 1.2s ease-out forwards;
+  animation-delay: 2s;
+}
+
+/* keyframes */
+@keyframes slideInRight {
+  0% {
+    opacity: 0;
+    transform: translateX(200px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInLeft {
+  0% {
+    opacity: 0;
+    transform: translateX(-200px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes starPop {
+  0% {
+    opacity: 0;
+    transform: scale(0.5) rotate(-90deg);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.1) rotate(10deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+/* النجمة الأولى (PORT) */
+.port-line .ss {
+  position: relative;
+  top: -80px;
+  left: 20px;   /* حركتها يمين */
+  width: 100px;
+  height: auto;
+}
+
+/* النجمة التانية (FOLIO) */
+.degree-stars {
+  position: relative;
+  top: -5px;
+  left: 450px;
+  width: 100px;
+  height: auto;
+}
+
+/* Responsive */
+
+/* موبايل */
+@media (max-width: 768px) {
+  .hero-text p {
+    font-size: 120px;
+  }
+
+  .port-line .ss {
+    top: -40px;
+    left: 10px;  /* متظبطة يمين شوية */
+    width: 50px;
+  }
+
+  .degree-stars {
+    top: -10px;
+    left: 150px;
+    width: 50px;
+  }
+}
+
+/* تابلت */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .hero-text p {
+    font-size: 200px;
+  }
+
+  .port-line .ss {
+    top: -60px;
+    left: 15px; /* متظبطة يمين */
+    width: 70px;
+  }
+
+  .degree-stars {
+    top: -15px;
+    left: 280px;
+    width: 70px;
+  }
+}
+

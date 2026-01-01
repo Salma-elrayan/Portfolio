@@ -1,0 +1,357 @@
+  .resume-container {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;     
+  background:
+    radial-gradient(circle at top right, rgba(160, 82, 45, 0.5), transparent 50%),
+    radial-gradient(circle at bottom left, rgba(160, 82, 45, 0.5), transparent 50%),
+    #1e1b1b;
+  overflow: hidden;
+}
+
+.resume {
+  padding-top: 80px;
+}
+.resume-star{
+  margin-left: 280px;
+}
+.resume-header {
+  text-align: left;
+  margin-bottom: 20px;
+  margin-left: 250px;
+}
+
+.resume-content {
+  display: flex;              
+  justify-content: space-between; 
+  align-items: flex-start;    
+  gap: 40px;  
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.personal-info,
+.education {
+  width: 48%;   
+}
+
+.info-item,
+.education-university,
+.education-years,
+.education-degree,
+.education-bootcamp {
+  margin: 5px 0;               
+}
+
+.resume-header h2 {
+  color:white;
+}
+
+.personal-info h3 {
+  color: #FF7300;
+  font-weight: 300;
+}
+
+.info-item {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+  color:#b0a7a7;
+  font-weight: 200;
+}
+
+.info-item span {
+  font-weight: 200;
+  color: white;
+}
+
+.info-label {
+  font-weight: bold;
+  min-width: 120px;
+}
+
+.education p {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.education-university,
+.education-years,
+.education-degree,
+.education-bootcamp {
+  font-weight: normal;
+}
+
+.education-label {
+  font-weight: bold;
+  min-width: 120px;
+}
+
+.education h3 {
+  color: #FF7300;
+  font-weight: 300;
+}
+
+.education-university {
+  font-weight: 200;
+  color: white;
+}
+
+.education-years {
+  color:#b0a7a7;
+  font-weight: 200;
+}
+
+.education-degree {
+  color:#b0a7a7;
+  font-weight: 200;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.education-bootcamp {
+  font-weight: 200;
+  color: white;
+}
+
+
+.skills {
+  color: #fff;
+  padding: 40px;
+  font-family: Arial, sans-serif;
+}
+
+.skills-title {
+  color: #FF7300;
+  font-size: 24px;
+  font-weight: 300;
+  margin-bottom: 20px;
+  text-align: left;
+  margin-left: 210px;
+}
+
+.skills-icons {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 20px;
+  margin-left: 210px;
+  text-align: left;
+}
+
+.skill-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.skill-icon {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  margin-bottom: 8px;
+}
+
+.skills-lists {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 20px;
+  margin-left: 210px;
+  text-align: left;
+}
+
+.skills-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.skills-list li {
+  margin-bottom: 12px;
+  line-height: 1.4;
+  font-size: 15px;
+  display: flex;
+  align-items: flex-start;
+}
+
+.bullet-icon {
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+  margin-top: 4px;
+}
+
+.skill-item p {
+  color:#b0a7a7;
+}
+
+@media (max-width: 768px) {
+  .resume-header {
+    text-align: left;
+    margin-left: 20px;
+  }
+
+  .resume-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 0 20px;
+  }
+
+  .personal-info,
+  .education {
+    width: 100%;
+  }
+
+  .skills {
+    padding: 20px;
+  }
+
+  .skills-title {
+    text-align: left;
+    margin-left: 20px;
+  }
+
+  .skills-icons {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-left: 20px;
+    gap: 20px;
+  }
+
+  .skills-lists {
+    grid-template-columns: 1fr;
+    margin-left: 20px;
+  }
+
+  .skills-list li {
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .resume-header {
+    margin-left: 60px;
+  }
+
+  .resume-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 0 40px;
+  }
+
+  .personal-info,
+  .education {
+    width: 100%;
+  }
+
+  .skills-title {
+    margin-left: 60px;
+    text-align: left;
+  }
+
+  .skills-icons {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-left: 60px;
+    gap: 30px;
+  }
+
+  .skills-lists {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-left: 60px;
+  }
+}  
+
+/* ====== Animation States (قبل الظهور) ====== */
+.resume-header,
+.personal-info,
+.education,
+.skills-title,
+.skills-icons .skill-item,
+.skills-list li,
+.resume-star,
+.degree-star {
+  opacity: 0;
+}
+
+/* ====== Animation عند تفعيل .animate-show ====== */
+.animate-show .resume-header {
+  animation: fadeDown 1s ease forwards;
+}
+
+.animate-show .personal-info {
+  animation: slideInLeft 1.2s ease forwards;
+  animation-delay: 0.3s;
+}
+
+.animate-show .education {
+  animation: slideInRight 1.2s ease forwards;
+  animation-delay: 0.6s;
+}
+
+.animate-show .skills-title {
+  animation: fadeUp 1s ease forwards;
+  animation-delay: 0.9s;
+}
+
+/* Skills icons مع stagger delay */
+.animate-show .skills-icons .skill-item:nth-child(1) { animation: fadeUp 1s ease forwards; animation-delay: 1.1s; }
+.animate-show .skills-icons .skill-item:nth-child(2) { animation: fadeUp 1s ease forwards; animation-delay: 1.3s; }
+.animate-show .skills-icons .skill-item:nth-child(3) { animation: fadeUp 1s ease forwards; animation-delay: 1.5s; }
+
+/* Skills list مع stagger delay */
+.animate-show .skills-list li {
+  animation: fadeUp 0.8s ease forwards;
+}
+
+.animate-show .skills-list li:nth-child(1) { animation-delay: 1.7s; }
+.animate-show .skills-list li:nth-child(2) { animation-delay: 1.9s; }
+.animate-show .skills-list li:nth-child(3) { animation-delay: 2.1s; }
+.animate-show .skills-list li:nth-child(4) { animation-delay: 2.3s; }
+.animate-show .skills-list li:nth-child(5) { animation-delay: 2.5s; }
+.animate-show .skills-list li:nth-child(6) { animation-delay: 2.7s; }
+.animate-show .skills-list li:nth-child(7) { animation-delay: 2.9s; }
+
+/* ⭐ النجوم */
+.animate-show .resume-star {
+  animation: starSpin 1s ease forwards;
+  animation-delay: 0.2s;
+}
+
+.animate-show .degree-star {
+  animation: starSpin 1s ease forwards;
+  animation-delay: 1s;
+}
+
+/* ====== Keyframes ====== */
+@keyframes fadeDown {
+  0% { opacity: 0; transform: translateY(-40px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideInLeft {
+  0% { opacity: 0; transform: translateX(-150px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slideInRight {
+  0% { opacity: 0; transform: translateX(150px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes fadeUp {
+  0% { opacity: 0; transform: translateY(40px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes starSpin {
+  0% { opacity: 0; transform: scale(0.5) rotate(-180deg); }
+  70% { opacity: 1; transform: scale(1.2) rotate(20deg); }
+  100% { opacity: 1; transform: scale(1) rotate(0); }
+} 

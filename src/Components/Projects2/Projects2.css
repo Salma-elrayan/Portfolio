@@ -1,0 +1,21 @@
+/* ===== Projects2 Animation ===== */
+.project-card {
+  /* opacity: 0; */
+  transform: translateY(50px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.animate-show-project2 .project-card {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* تأخير متدرج لكل كارد */
+.animate-show-project2 .project-card:nth-child(1) { transition-delay: 0.2s; }
+.animate-show-project2 .project-card:nth-child(2) { transition-delay: 0.4s; }
+
+/* Hover effect */
+.project-card:hover {
+  transform: translateY(-5px) scale(1.02);
+  transition: transform 0.3s ease;
+}

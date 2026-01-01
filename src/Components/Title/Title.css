@@ -1,0 +1,153 @@
+
+.title-containe {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  background:
+    url("/assets/back%20ground.png") no-repeat center center / cover,
+    radial-gradient(circle at bottom left, rgba(160, 82, 45, 0.5), transparent 50%),
+    #1e1b1b;
+  overflow: hidden;
+  padding: 50px 0;
+
+  display: flex;
+  flex-direction: column; 
+  justify-content: center; 
+  align-items: center;     
+  height: 100vh;           
+  text-align: center;    
+}
+
+.title-containe h1 {
+  color: white;
+  font-size: 80px;
+  margin: 20px 0 10px;
+  font-weight: 600;
+}
+
+.title-containe p {
+  color: #b0a7a7;
+  font-size: 15px;
+  max-width: 500px;
+}
+
+
+.degree-starss {
+  position: relative;
+  left: 350px; 
+}
+
+.resume-starss {
+  position: relative;
+  left: -300px;
+}
+
+
+@media (max-width: 768px) {
+  .degree-starss {
+    left: 100px;   
+    top: 40px;    
+  }
+
+  .resume-starss {
+    left: -100px; 
+    top: 40px;     
+  }
+
+  .title-containe h1 {
+    font-size: 40px;
+  }
+
+  .title-containe p {
+    font-size: 14px;
+    max-width: 90%;
+  }
+}
+
+
+@media (max-width: 1024px) {
+  .degree-starss {
+    left: 150px;
+    top: 35px;   
+  }
+
+  .resume-starss {
+    left: -150px;
+    top: 35px;
+  }
+
+  .title-containe h1 {
+    font-size: 60px;
+  }
+
+  .title-containe p {
+    font-size: 15px;
+    max-width: 80%;
+  }
+} 
+/* افتراضي مخفي */
+.title-containe h1,
+.title-containe p,
+.title-containe .resume-starss,
+.title-containe .degree-starss {
+  opacity: 0;
+}
+
+/* لما ياخد class animate-show-title */
+.animate-show-title h1 {
+  animation: slideInLeftTitle 1.2s ease forwards;
+  animation-delay: 0.2s;
+}
+
+.animate-show-title p {
+  animation: slideInRightTitle 1.2s ease forwards;
+  animation-delay: 0.6s;
+}
+
+.animate-show-title .resume-starss {
+  animation: starPopTitle 1.2s ease-out forwards;
+  animation-delay: 1s;
+}
+
+.animate-show-title .degree-starss {
+  animation: starPopTitle 1.2s ease-out forwards;
+  animation-delay: 1.3s;
+}
+
+/* ===== Keyframes ===== */
+@keyframes slideInLeftTitle {
+  0% {
+    opacity: 0;
+    transform: translateX(-200px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRightTitle {
+  0% {
+    opacity: 0;
+    transform: translateX(200px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes starPopTitle {
+  0% {
+    opacity: 0;
+    transform: scale(0.5) rotate(-90deg);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.1) rotate(10deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
